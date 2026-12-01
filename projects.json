@@ -406,6 +406,14 @@
       "description": "A fast, native disk cleanup app for Windows: see where the space went, review recommendations and uninstall apps."
     },
     {
+      "name": "Veil",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/grok-insider/veil",
+      "image": "https://raw.githubusercontent.com/grok-insider/veil/master/packaging/windows/assets/veil-icon.svg",
+      "description": "A freeze-first screenshot tool with annotation, pinning, scrolling capture and screen recording, for Hyprland, Sway, Niri, KDE Plasma 6, wlroots, COSMIC and Windows 10/11. GNOME and X11 are not supported."
+    },
+    {
       "name": "Yozora",
       "category": "Apps",
       "subcategory": "System Utilities",
