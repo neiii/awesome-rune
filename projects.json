@@ -9,6 +9,14 @@
       "description": "Native UI for agent-usage: sessions, tokens and API cost summed across every installed coding harness, per harness and per model."
     },
     {
+      "name": "Better Review Desktop",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/loukotal/better-review-app",
+      "image": "https://raw.githubusercontent.com/loukotal/better-review-app/main/assets/AppIcon.png",
+      "description": "Native macOS app for Better Review, with a menu bar, virtualized syntax-highlighted diffs and the web app's AI review tools, without the Kanban board."
+    },
+    {
       "name": "Calm Toad",
       "category": "Apps",
       "subcategory": "Developer Tools",
@@ -22,6 +30,13 @@
       "subcategory": "Developer Tools",
       "url": "https://github.com/Dishant1804/Collate",
       "description": "A lightweight git diff viewer for macOS and Linux that shows diffs, pull requests and issues, with a repository map and an agent that can make changes."
+    },
+    {
+      "name": "Eon",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/Yazelix/eon/tree/edge/venus",
+      "description": "Alpha terminal workspace for AI coding agents, with tabs, panes and detachable sessions. On edge, Venus draws the window with Eon's Rune fork; releases through v0.1.29 still use the earlier native host. For x86_64 Linux on native Wayland, plus an early Nix preview on Apple Silicon macOS 14+."
     },
     {
       "name": "Jev Inspector",
@@ -362,6 +377,13 @@
       "description": "A small macOS screenshot tool with screen, window and selection modes, delays, global shortcuts and a preview."
     },
     {
+      "name": "EchoDock",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/adityavardhansharma/EchoDock",
+      "description": "A macOS-style dock for Omarchy and Hyprland whose Liquid Glass lens refracts a live picture of the wallpaper and windows behind it. Needs Hyprland 0.57+. Drawn with rune-dock, a vendored fork of Rune."
+    },
+    {
       "name": "Hokum",
       "category": "Apps",
       "subcategory": "System Utilities",
@@ -443,6 +465,18 @@
       "url": "https://github.com/RyanLatimer/carterai",
       "image": "https://raw.githubusercontent.com/RyanLatimer/carterai/main/assets/icon.svg",
       "description": "Minimal local GPT-2 chat for Apple Silicon with Metal inference and rune-kit components."
+    },
+    {
+      "name": "rune-bot-avatar",
+      "category": "Libraries",
+      "url": "https://github.com/OvertakeWin/rune-bot-avatar",
+      "description": "Native GPU rendering of layered bot-avatar packs in Rune apps: v1 back, face, hair and eyes layers, with relief, head turns, eye tracking and expressions."
+    },
+    {
+      "name": "rune-flow",
+      "category": "Libraries",
+      "url": "https://github.com/mohamedaminetebini/rune-flow",
+      "description": "A node-based editor for Rune, inspired by React Flow, where your app owns the nodes, edges and viewport. Early (0.1); the API may change between minor versions."
     },
     {
       "name": "rune-fx",
