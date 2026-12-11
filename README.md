@@ -24,7 +24,7 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/anomalyco/hex"><img src="https://raw.githubusercontent.com/anomalyco/hex/dev/.github/assets/hex-icon.png" width="96" height="96" alt=""></a><br>
 <a href="https://github.com/anomalyco/hex"><b>Hex</b></a><br>
 <img src="assets/stars/star-gold.png" height="32" align="middle" alt="10.3k stars"> <b>10.3k</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/hex.png?v=8c54b7041649" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/hex.png?v=14e69856d3a7" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v3.8.1</code> today</sub><br>
 <sub>Local voice dictation for macOS, Windows and Linux.</sub>
 </td>
@@ -129,7 +129,7 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 </tr>
 <tr>
 <td align="center" valign="top" width="33%">
-<a href="https://github.com/no-phux/phux/tree/main/clients/rune"><img src="https://raw.githubusercontent.com/no-phux/phux/main/docs/assets/fox-mark.png" width="56" height="56" alt=""></a><br>
+<a href="https://github.com/no-phux/phux/tree/main/clients/rune"><img src="https://raw.githubusercontent.com/no-phux/phux/main/clients/rune/packaging/AppIcon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/no-phux/phux/tree/main/clients/rune"><b>phux</b></a><br>
 <img src="assets/stars/star-rose.png" height="32" align="middle" alt="29 stars"> <b>29</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/phux.png?v=b6f9531db4d2" height="32" alt="Commits per day over the last 28 days"><br>
@@ -155,7 +155,7 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 </tr>
 <tr>
 <td align="center" valign="top" width="33%">
-<a href="https://github.com/shuv1337/rex-rune"><img src="https://raw.githubusercontent.com/shuv1337/rex-rune/master/resources/icons/128x128/apps/dev.shuv.rex-linux.png" width="56" height="56" alt=""></a><br>
+<a href="https://github.com/shuv1337/rex-rune"><img src="https://raw.githubusercontent.com/shuv1337/rex-rune/master/resources/icons/128x128/apps/dev.shuv.rex-rune.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/shuv1337/rex-rune"><b>Rex for Linux</b></a><br>
 <img src="assets/stars/star-silver.png" height="32" align="middle" alt="199 stars"> <b>199</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rex-for-linux.png?v=79cd3f4cee86" height="32" alt="Commits per day over the last 28 days"><br>
@@ -235,7 +235,7 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/anomalyco/hex"><img src="https://raw.githubusercontent.com/anomalyco/hex/dev/.github/assets/hex-icon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/hex"><b>Hex</b></a><br>
 <img src="assets/stars/star-gold.png" height="32" align="middle" alt="10.3k stars"> <b>10.3k</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/hex.png?v=8c54b7041649" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/hex.png?v=14e69856d3a7" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v3.8.1</code> today</sub><br>
 <sub>Local voice dictation for macOS, Windows and Linux.</sub>
 </td>
@@ -303,8 +303,6 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/0xQuerencia/x"><img src="https://github.com/0xQuerencia.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/0xQuerencia/x"><b>X</b></a><br>
-<img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/x.png?v=1406705a2f3b" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A fork of Hex for Linux that adds voice commands: open apps, run searches and switch Hyprland workspaces.</sub>
 </td>
 </tr>
@@ -349,8 +347,6 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/andresmarpz/hexframe/tree/main/crates/app"><img src="https://github.com/andresmarpz.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/andresmarpz/hexframe/tree/main/crates/app"><b>Hexframe</b></a><br>
-<img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="3 stars"> <b>3</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/hexframe.png?v=1fbd9ee60cd4" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Early preview of an automatic League of Legends recorder for Windows 10 2004 or newer, with death review, clips and an event timeline.</sub>
 </td>
 <td align="center" valign="top" width="33%">
