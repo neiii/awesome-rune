@@ -72,7 +72,7 @@
       "category": "Apps",
       "subcategory": "Developer Tools",
       "url": "https://github.com/no-phux/phux/tree/main/clients/rune",
-      "image": "https://raw.githubusercontent.com/no-phux/phux/main/docs/assets/fox-mark.png",
+      "image": "https://raw.githubusercontent.com/no-phux/phux/main/clients/rune/packaging/AppIcon.png",
       "description": "Alpha desktop client for phux, a terminal multiplexer whose server you can drive from code and that tracks which panes run a coding agent."
     },
     {
@@ -95,7 +95,7 @@
       "category": "Apps",
       "subcategory": "Developer Tools",
       "url": "https://github.com/shuv1337/rex-rune",
-      "image": "https://raw.githubusercontent.com/shuv1337/rex-rune/master/resources/icons/128x128/apps/dev.shuv.rex-linux.png",
+      "image": "https://raw.githubusercontent.com/shuv1337/rex-rune/master/resources/icons/128x128/apps/dev.shuv.rex-rune.png",
       "description": "Unofficial native Linux client for Rex, the terminal multiplexer from Superlogical."
     },
     {
