@@ -39,6 +39,14 @@
       "description": "Alpha terminal workspace for AI coding agents, with tabs, panes and detachable sessions. On edge, Venus draws the window with Eon's Rune fork; releases through v0.1.29 still use the earlier native host. For x86_64 Linux on native Wayland, plus an early Nix preview on Apple Silicon macOS 14+."
     },
     {
+      "name": "Genmubot",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/genmuon/genmubot/tree/main/client-rune",
+      "image": "https://raw.githubusercontent.com/genmuon/genmubot/main/client-rune/assets/icon-192.png",
+      "description": "A local-first AI bot workbench for macOS, Windows and Linux, with sandboxed QuickJS widgets, a CRDT personal space and built-in IMAP, SMTP and POP3 mail. On Linux, rich HTML mail and document previews open in an external app. Drawn with Genmubot's fork of Rune (AGPL-3.0)."
+    },
+    {
       "name": "Jev Inspector",
       "category": "Apps",
       "subcategory": "Developer Tools",
@@ -111,6 +119,14 @@
       "subcategory": "Developer Tools",
       "url": "https://github.com/voxtellai/softphone-use",
       "description": "A SIP softphone for macOS, Linux and Windows that coding agents control through an HTTP API or an MCP server, with a native window for calls, SIP traces and transcripts of agent calls."
+    },
+    {
+      "name": "Synara (Rune)",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/cmdr-chara/Rust-Synara/tree/Rune/rust/shell",
+      "image": "https://raw.githubusercontent.com/cmdr-chara/Rust-Synara/Rune/rust/shell/assets/app-icon-dark.png",
+      "description": "Upcoming native Rune replacement for Synara's Electron shell: a local-first desktop workspace for coding agents. The port is still in progress."
     },
     {
       "name": "t3code-desktop-rune",
@@ -201,6 +217,14 @@
       "url": "https://github.com/bjarneo/quire/tree/main/desktop",
       "image": "https://raw.githubusercontent.com/bjarneo/quire/main/assets/brand/mark.svg",
       "description": "A note editor for a plain folder of Markdown files, with a Rune desktop app and an Android app."
+    },
+    {
+      "name": "Runtion",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/lassejlv/runtion",
+      "image": "https://raw.githubusercontent.com/lassejlv/runtion/main/packaging/icon.png",
+      "description": "A native Notion client in Rust, drawn on the GPU with Rune. One binary for macOS, Windows and Linux."
     },
     {
       "name": "rusty-pencil",
