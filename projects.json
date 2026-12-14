@@ -9,6 +9,13 @@
       "description": "Native UI for agent-usage: sessions, tokens and API cost summed across every installed coding harness, per harness and per model."
     },
     {
+      "name": "Agentry",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/marcodenic/agentry",
+      "description": "A free alpha floating panel for Apple Silicon Macs that tracks coding-agent jobs across projects: who needs an answer, what's running, and which changes are ready for review."
+    },
+    {
       "name": "Better Review Desktop",
       "category": "Apps",
       "subcategory": "Developer Tools",
@@ -149,6 +156,14 @@
       "subcategory": "Productivity",
       "url": "https://github.com/vangheem/dullview",
       "description": "A folder of Markdown files as a slide deck, with templates, PowerPoint template import and live reload. Prebuilt for macOS and Linux x86_64."
+    },
+    {
+      "name": "Echo",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/JOYCEQL/Echo",
+      "image": "https://raw.githubusercontent.com/JOYCEQL/Echo/main/docs/images/echo-icon.png",
+      "description": "An offline native desktop app for macOS 13 or later and Windows 10 1809 or later (x64) that organizes Markdown documents and hand-drawn whiteboards in spaces, with no account."
     },
     {
       "name": "EchoSpot",
@@ -467,6 +482,14 @@
       "description": "Alpha desktop shell for Hyprland built with Rune."
     },
     {
+      "name": "zeropane",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/simosako/zeropane",
+      "image": "https://raw.githubusercontent.com/simosako/zeropane/main/assets/AppIcon-256.png",
+      "description": "A lightweight, keyboard-first dual-pane file manager for macOS 13 or later, inspired by Midnight Commander."
+    },
+    {
       "name": "Runesweeper",
       "category": "Apps",
       "subcategory": "Games",
@@ -489,6 +512,12 @@
       "url": "https://github.com/RyanLatimer/carterai",
       "image": "https://raw.githubusercontent.com/RyanLatimer/carterai/main/assets/icon.svg",
       "description": "Minimal local GPT-2 chat for Apple Silicon with Metal inference and rune-kit components."
+    },
+    {
+      "name": "Relic",
+      "category": "Libraries",
+      "url": "https://github.com/protocol-works/relic/tree/main/crates/relic-rune",
+      "description": "A small, portable Three.js-style 3D engine for Rust, with a Rune bridge for zero-copy 3D viewports inside Rune UIs. Pre-release (0.1.0-dev)."
     },
     {
       "name": "rune-bot-avatar",
