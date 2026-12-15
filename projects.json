@@ -180,6 +180,14 @@
       "description": "An early cross-platform browser shell that opens a native window with an editable address bar and an empty content area."
     },
     {
+      "name": "Folio",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/MRL-00/folio",
+      "image": "https://raw.githubusercontent.com/MRL-00/folio/main/assets/AppIcon.png",
+      "description": "A macOS 13 or later viewer (Apple silicon download) for PDFs, Markdown, HTML, CSV, JSON and text that edits Markdown, fills and signs PDF forms, and includes an agent panel using the claude and codex CLIs."
+    },
+    {
       "name": "Grim",
       "category": "Apps",
       "subcategory": "Productivity",
@@ -339,6 +347,14 @@
       "description": "Fast DJ USB export software for a rekordbox library, a Rekordbox alternative."
     },
     {
+      "name": "Splice",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/LeoSM-07/splice",
+      "image": "https://raw.githubusercontent.com/LeoSM-07/splice/main/macos/AppIcon.svg",
+      "description": "A minimal Jellyfin client; this repository is the macOS desktop edition, and the README also describes a web MVP and an initial iOS port."
+    },
+    {
       "name": "Spotseek",
       "category": "Apps",
       "subcategory": "Media",
@@ -353,6 +369,14 @@
       "url": "https://github.com/caulifluoride/stereo",
       "image": "https://raw.githubusercontent.com/caulifluoride/stereo/master/assets/stereo.svg",
       "description": "A music player in the spirit of the old iTunes, with Party Shuffle and other niceties."
+    },
+    {
+      "name": "Stremio Rune (Linux)",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/isthatyousaf/stremio-rune",
+      "image": "https://raw.githubusercontent.com/isthatyousaf/stremio-rune/main/assets/icon.svg",
+      "description": "An early native Stremio client for x86-64 Linux (Wayland and X11), built on Stremio Core and libmpv; expect bugs."
     },
     {
       "name": "stremio-rune",
@@ -421,6 +445,14 @@
       "subcategory": "System Utilities",
       "url": "https://github.com/adityavardhansharma/EchoDock",
       "description": "A macOS-style dock for Omarchy and Hyprland whose Liquid Glass lens refracts a live picture of the wallpaper and windows behind it. Needs Hyprland 0.57+. Drawn with rune-dock, a vendored fork of Rune."
+    },
+    {
+      "name": "faderbird",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/mynameistito/faderbird",
+      "image": "https://raw.githubusercontent.com/mynameistito/faderbird/main/assets/brand/faderbird.svg",
+      "description": "A free desktop audio mixer with per-source processing, separate monitor and audience mixes, EQ and VST3 inserts, and a virtual mic on Windows: installers for Windows x64, Apple silicon macOS and Ubuntu 24.04, with an experimental audio backend on macOS and Linux and hardware testing only on Windows."
     },
     {
       "name": "Hokum",
@@ -512,6 +544,18 @@
       "url": "https://github.com/RyanLatimer/carterai",
       "image": "https://raw.githubusercontent.com/RyanLatimer/carterai/main/assets/icon.svg",
       "description": "Minimal local GPT-2 chat for Apple Silicon with Metal inference and rune-kit components."
+    },
+    {
+      "name": "antd-rune",
+      "category": "Libraries",
+      "url": "https://github.com/GrenAnHao/antd-rune",
+      "description": "All 71 Ant Design v6 components, rendered natively on the GPU with Rune."
+    },
+    {
+      "name": "openui-rune",
+      "category": "Libraries",
+      "url": "https://github.com/ajac-zero/openui-rune",
+      "description": "A native renderer that streams OpenUI Lang into Rune UI."
     },
     {
       "name": "Relic",
