@@ -83,6 +83,14 @@
       "description": "The native Rune desktop app for OpenCode on macOS, Windows and Linux, and in the browser over WebGPU, plus session crates you can embed in other Rune apps. Published desktop builds are the dev channel, and there is no stable release."
     },
     {
+      "name": "OpenRustBot",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/esmworks/openrustbot/tree/main/apps/desktop",
+      "image": "https://raw.githubusercontent.com/esmworks/openrustbot/main/assets/icon/icon-1024.png",
+      "description": "Desktop app for OpenRustBot, an open-source team of AI bots that run agent CLIs such as Claude Code and Codex on your own server or computer, for Apple Silicon macOS, Windows x64 and Linux x64."
+    },
+    {
       "name": "phux",
       "category": "Apps",
       "subcategory": "Developer Tools",
@@ -232,6 +240,13 @@
       "url": "https://github.com/bjarneo/quire/tree/main/desktop",
       "image": "https://raw.githubusercontent.com/bjarneo/quire/main/assets/brand/mark.svg",
       "description": "A note editor for a plain folder of Markdown files, with a Rune desktop app and an Android app."
+    },
+    {
+      "name": "Rune Deck",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/Raghav-Kochhar/rune-decks",
+      "description": "A native presentation engine for decks that AI agents write as typed JSON: 30 layouts, headless checks for overflow, contrast and missing glyphs, and PNG, vector PDF and HTML export from one `deck` binary with an MCP server. Prebuilt for Linux x86_64 and Windows."
     },
     {
       "name": "Runtion",
