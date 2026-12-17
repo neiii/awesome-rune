@@ -529,6 +529,13 @@
       "description": "Minimal local GPT-2 chat for Apple Silicon with Metal inference and rune-kit components."
     },
     {
+      "name": "OCULUM",
+      "category": "Apps",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/lambdasolver2/oculum",
+      "description": "An educational human anatomy atlas written fully in Rust that runs in the browser on WebAssembly and WebGPU, with a whole-body 3D model, imaging studies, quizzes and an eye section with clinical tools and narrated patient-case simulations. Not a medical device."
+    },
+    {
       "name": "Relic",
       "category": "Libraries",
       "url": "https://github.com/protocol-works/relic/tree/main/crates/relic-rune",
