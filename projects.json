@@ -32,6 +32,20 @@
       "description": "A desktop website crawler for SEO audits of one host's titles, meta descriptions, headings, response codes, canonicals, images and links."
     },
     {
+      "name": "Certify Decoder",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/webprofusion/certify-decoder",
+      "description": "Pure-Rust desktop app for decoding, auditing and inspecting PEM, CRT, DER, KEY, CSR, CRL, PKCS#7/CMS, PKCS#12/PFX and OpenSSH files, with trust chain verification, an ASN.1 tree and hex view. Ships a Windows installer."
+    },
+    {
+      "name": "CodeNomad",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/NeuralNomadsAI/CodeNomad",
+      "description": "Native Rust workspace for OpenCode on Windows, macOS, Linux, WebAssembly, Android and iOS, with multi-project and remote-server tabs, Git worktrees and diffs, embedded web previews, voice input and panel extensions."
+    },
+    {
       "name": "Collate",
       "category": "Apps",
       "subcategory": "Developer Tools",
@@ -81,6 +95,14 @@
       "subcategory": "Developer Tools",
       "url": "https://github.com/anomalyco/opencode-rune",
       "description": "The native Rune desktop app for OpenCode on macOS, Windows and Linux, and in the browser over WebGPU, plus session crates you can embed in other Rune apps. Published desktop builds are the dev channel, and there is no stable release."
+    },
+    {
+      "name": "OpenRustBot",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/esmworks/openrustbot/tree/main/apps/desktop",
+      "image": "https://raw.githubusercontent.com/esmworks/openrustbot/main/assets/icon/icon-1024.png",
+      "description": "Desktop app for OpenRustBot, an open-source team of AI bots that run agent CLIs such as Claude Code and Codex on your own server or computer, for Apple Silicon macOS, Windows x64 and Linux x64."
     },
     {
       "name": "phux",
@@ -240,6 +262,13 @@
       "url": "https://github.com/bjarneo/quire/tree/main/desktop",
       "image": "https://raw.githubusercontent.com/bjarneo/quire/main/assets/brand/mark.svg",
       "description": "A note editor for a plain folder of Markdown files, with a Rune desktop app and an Android app."
+    },
+    {
+      "name": "Rune Deck",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/Raghav-Kochhar/rune-decks",
+      "description": "A native presentation engine for decks that AI agents write as typed JSON: 30 layouts, headless checks for overflow, contrast and missing glyphs, and PNG, vector PDF and HTML export from one `deck` binary with an MCP server. Prebuilt for Linux x86_64 and Windows."
     },
     {
       "name": "Runtion",
@@ -544,6 +573,13 @@
       "url": "https://github.com/RyanLatimer/carterai",
       "image": "https://raw.githubusercontent.com/RyanLatimer/carterai/main/assets/icon.svg",
       "description": "Minimal local GPT-2 chat for Apple Silicon with Metal inference and rune-kit components."
+    },
+    {
+      "name": "OCULUM",
+      "category": "Apps",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/lambdasolver2/oculum",
+      "description": "An educational human anatomy atlas written fully in Rust that runs in the browser on WebAssembly and WebGPU, with a whole-body 3D model, imaging studies, quizzes and an eye section with clinical tools and narrated patient-case simulations. Not a medical device."
     },
     {
       "name": "antd-rune",
