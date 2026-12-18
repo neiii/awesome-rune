@@ -32,6 +32,20 @@
       "description": "A desktop website crawler for SEO audits of one host's titles, meta descriptions, headings, response codes, canonicals, images and links."
     },
     {
+      "name": "Certify Decoder",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/webprofusion/certify-decoder",
+      "description": "Pure-Rust desktop app for decoding, auditing and inspecting PEM, CRT, DER, KEY, CSR, CRL, PKCS#7/CMS, PKCS#12/PFX and OpenSSH files, with trust chain verification, an ASN.1 tree and hex view. Ships a Windows installer."
+    },
+    {
+      "name": "CodeNomad",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/NeuralNomadsAI/CodeNomad",
+      "description": "Native Rust workspace for OpenCode on Windows, macOS, Linux, WebAssembly, Android and iOS, with multi-project and remote-server tabs, Git worktrees and diffs, embedded web previews, voice input and panel extensions."
+    },
+    {
       "name": "Collate",
       "category": "Apps",
       "subcategory": "Developer Tools",
