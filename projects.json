@@ -113,6 +113,13 @@
       "description": "Alpha desktop client for phux, a terminal multiplexer whose server you can drive from code and that tracks which panes run a coding agent."
     },
     {
+      "name": "Pi Pocket Desktop",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/TannerMidd/pi-pocket-desktop",
+      "description": "Alpha native desktop app for Pi Pocket that connects to a local, network or Tailscale server (or starts its own bundled server) with session views, streaming transcripts, subagent boards and a command launcher. Tested live on Linux x86_64; Apple silicon macOS and Windows x64 builds are CI-tested only."
+    },
+    {
       "name": "Prime Agent Desktop",
       "category": "Apps",
       "subcategory": "Developer Tools",
@@ -163,6 +170,13 @@
       "subcategory": "Developer Tools",
       "url": "https://github.com/ImBIOS/t3code-desktop-rune",
       "description": "T3 Code Desktop recreated in Rune for Linux, targeting 1:1 parity with the nightly build."
+    },
+    {
+      "name": "Darkline",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/anomalyco/darkline",
+      "description": "A free, native Rust PDF reader and editor from Anomaly with tabs, text selection and search, OCR for scans and images, page editing, markup, forms, signatures and a matching `darkline` CLI for scripts and agents. No AI features."
     },
     {
       "name": "Deadbolt",
@@ -512,6 +526,13 @@
       "url": "https://github.com/OnFireByte/Mojito",
       "image": "https://raw.githubusercontent.com/OnFireByte/Mojito/main/docs/icon/AppIcon.iconset/icon_128x128.png",
       "description": "A macOS shortcut app that turns Caps Lock into a Meta key for arrows, input switching and an app-switching overlay."
+    },
+    {
+      "name": "Rune Explorer",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/p4cs-974/rune-explorer",
+      "description": "A macOS file explorer with Finder-style shortcuts, a command palette, tabs, split panes, a preview panel with embedded QuickLook fallback, and file operations with undo/redo."
     },
     {
       "name": "Sheath",
