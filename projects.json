@@ -135,12 +135,12 @@
       "description": "A native macOS and Linux app, plus the prism CLI, that manages agent skills and MCP servers across Claude Code, Cursor, Codex and other agents, including on machines reached over ssh."
     },
     {
-      "name": "Rex for Linux",
+      "name": "Rex Rune",
       "category": "Apps",
       "subcategory": "Developer Tools",
       "url": "https://github.com/shuv1337/rex-rune",
       "image": "https://raw.githubusercontent.com/shuv1337/rex-rune/master/resources/icons/128x128/apps/dev.shuv.rex-rune.png",
-      "description": "Unofficial native Linux client for Rex, the terminal multiplexer from Superlogical."
+      "description": "Unofficial native client for Superlogical’s Rex terminal multiplexer, built in Rust on Rune. Linux-first, with macOS and Windows builds from source."
     },
     {
       "name": "rune-term",
