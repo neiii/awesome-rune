@@ -460,6 +460,13 @@
       "description": "An early alpha, filesystem-first OpenCloud client for Linux: a daemon mounts Spaces over FUSE, with on-demand chunked reads, offline pins and per-Space sync."
     },
     {
+      "name": "Clické",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/nathbns/clicke",
+      "description": "A free, open-source macOS 26.1+ menu bar screenshot app with styled backgrounds, frames, shadows, annotations, on-device redaction and OCR, scrolling capture, QR scanning, and searchable history."
+    },
+    {
       "name": "Cloud Drive Mount",
       "category": "Apps",
       "subcategory": "System Utilities",
