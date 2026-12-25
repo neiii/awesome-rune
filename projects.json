@@ -301,6 +301,14 @@
       "description": "A cosy, hand-drawn, local-first whiteboard in the spirit of Excalidraw."
     },
     {
+      "name": "TiM",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/vadzimshpak/tim-tracker",
+      "image": "https://raw.githubusercontent.com/vadzimshpak/tim-tracker/master/assets/tim.svg",
+      "description": "A local-first time tracker for freelancers with an interactive timeline, multi-currency earnings, SQLite storage and PDF reports powered by Typst."
+    },
+    {
       "name": "WordInk",
       "category": "Apps",
       "subcategory": "Productivity",
