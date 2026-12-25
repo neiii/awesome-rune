@@ -255,6 +255,13 @@
       "description": "Native macOS menu bar dictation: tap a chord, speak, and the transcript is pasted in about a second."
     },
     {
+      "name": "Max Reader",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/jmariasanchez/max-reader",
+      "description": "Native macOS app for reading and listening to local PDFs and EPUBs with offline speech, OCR, audiobook export and no account or server. Version 0.1.0 is a source release for Apple silicon."
+    },
+    {
       "name": "Muninn",
       "category": "Apps",
       "subcategory": "Productivity",
@@ -577,6 +584,13 @@
       "url": "https://github.com/simosako/zeropane",
       "image": "https://raw.githubusercontent.com/simosako/zeropane/main/assets/AppIcon-256.png",
       "description": "A lightweight, keyboard-first dual-pane file manager for macOS 13 or later, inspired by Midnight Commander."
+    },
+    {
+      "name": "bargain_poe2",
+      "category": "Apps",
+      "subcategory": "Games",
+      "url": "https://github.com/luxus/bargain_poe2",
+      "description": "Native Path of Exile 2 price checker with a cursor-anchored in-game overlay, offline economy search across poe.ninja and poe2scout, item modifier parsing, OpenCode themes and chat macros. Currently Linux-only (Wayland); the last Windows-supported state is archived on the `windows-legacy` branch."
     },
     {
       "name": "Runesweeper",
