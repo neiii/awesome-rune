@@ -285,6 +285,14 @@
       "description": "A native presentation engine for decks that AI agents write as typed JSON: 30 layouts, headless checks for overflow, contrast and missing glyphs, and PNG, vector PDF and HTML export from one `deck` binary with an MCP server. Prebuilt for Linux x86_64 and Windows."
     },
     {
+      "name": "Runecall",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/nerhZ/Runecall",
+      "image": "https://raw.githubusercontent.com/nerhZ/Runecall/main/packaging/linux/runecall.svg",
+      "description": "A fast, keyboard-first command launcher and overlay for Windows and Linux with a signed plugin marketplace, clipboard history, instant math/unit/color/weather evaluation, file search, emoji and emoticons, and themes."
+    },
+    {
       "name": "Runtion",
       "category": "Apps",
       "subcategory": "Productivity",
