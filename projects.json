@@ -135,12 +135,12 @@
       "description": "A native macOS and Linux app, plus the prism CLI, that manages agent skills and MCP servers across Claude Code, Cursor, Codex and other agents, including on machines reached over ssh."
     },
     {
-      "name": "Rex for Linux",
+      "name": "Rex Rune",
       "category": "Apps",
       "subcategory": "Developer Tools",
       "url": "https://github.com/shuv1337/rex-rune",
       "image": "https://raw.githubusercontent.com/shuv1337/rex-rune/master/resources/icons/128x128/apps/dev.shuv.rex-rune.png",
-      "description": "Unofficial native Linux client for Rex, the terminal multiplexer from Superlogical."
+      "description": "Unofficial native client for Superlogical’s Rex terminal multiplexer, built in Rust on Rune. Linux-first, with macOS and Windows builds from source."
     },
     {
       "name": "rune-term",
@@ -255,6 +255,14 @@
       "description": "Native macOS menu bar dictation: tap a chord, speak, and the transcript is pasted in about a second."
     },
     {
+      "name": "Lanti",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/ifsheldon/lanti",
+      "image": "https://raw.githubusercontent.com/ifsheldon/lanti/lanti/apps/desktop/assets/icon/png/icon-256.png",
+      "description": "A reference manager and PDF reader built on Darkline, a lightweight Zotero alternative for macOS, Windows and Linux. Each library is a plain folder that Git can diff, with a matching `lanti` CLI for scripts and agents."
+    },
+    {
       "name": "Max Reader",
       "category": "Apps",
       "subcategory": "Productivity",
@@ -292,6 +300,14 @@
       "description": "A native presentation engine for decks that AI agents write as typed JSON: 30 layouts, headless checks for overflow, contrast and missing glyphs, and PNG, vector PDF and HTML export from one `deck` binary with an MCP server. Prebuilt for Linux x86_64 and Windows."
     },
     {
+      "name": "Runecall",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/nerhZ/Runecall",
+      "image": "https://raw.githubusercontent.com/nerhZ/Runecall/main/packaging/linux/runecall.svg",
+      "description": "A fast, keyboard-first command launcher and overlay for Windows and Linux with a signed plugin marketplace, clipboard history, instant math/unit/color/weather evaluation, file search, emoji and emoticons, and themes."
+    },
+    {
       "name": "Runtion",
       "category": "Apps",
       "subcategory": "Productivity",
@@ -306,6 +322,14 @@
       "url": "https://github.com/JohnDeeZimmermann/rusty-pencil",
       "image": "https://raw.githubusercontent.com/JohnDeeZimmermann/rusty-pencil/main/assets/icon.svg",
       "description": "A cosy, hand-drawn, local-first whiteboard in the spirit of Excalidraw."
+    },
+    {
+      "name": "TiM",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/vadzimshpak/tim-tracker",
+      "image": "https://raw.githubusercontent.com/vadzimshpak/tim-tracker/master/assets/tim.svg",
+      "description": "A local-first time tracker for freelancers with an interactive timeline, multi-currency earnings, SQLite storage and PDF reports powered by Typst."
     },
     {
       "name": "WordInk",
@@ -584,13 +608,6 @@
       "url": "https://github.com/simosako/zeropane",
       "image": "https://raw.githubusercontent.com/simosako/zeropane/main/assets/AppIcon-256.png",
       "description": "A lightweight, keyboard-first dual-pane file manager for macOS 13 or later, inspired by Midnight Commander."
-    },
-    {
-      "name": "bargain_poe2",
-      "category": "Apps",
-      "subcategory": "Games",
-      "url": "https://github.com/luxus/bargain_poe2",
-      "description": "Native Path of Exile 2 price checker with a cursor-anchored in-game overlay, offline economy search across poe.ninja and poe2scout, item modifier parsing, OpenCode themes and chat macros. Currently Linux-only (Wayland); the last Windows-supported state is archived on the `windows-legacy` branch."
     },
     {
       "name": "Runesweeper",
