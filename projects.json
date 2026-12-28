@@ -75,6 +75,13 @@
       "description": "An experimental native macOS and Windows inspector that runs a local relay in front of TypeSafe API traffic to inspect requests, responses and Jev answers."
     },
     {
+      "name": "Kilit",
+      "category": "Apps",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/onurceri/kilit",
+      "description": "CLI, TUI, and native window that lets coding agents use API keys without seeing them, approving requests locally with per-project daily limits and host rules. Preview (v0.1.0), used on macOS and Linux; the Windows version is an untested beta."
+    },
+    {
       "name": "layeredgit",
       "category": "Apps",
       "subcategory": "Developer Tools",
@@ -170,6 +177,13 @@
       "subcategory": "Developer Tools",
       "url": "https://github.com/ImBIOS/t3code-desktop-rune",
       "description": "T3 Code Desktop recreated in Rune for Linux, targeting 1:1 parity with the nightly build."
+    },
+    {
+      "name": "Ansa",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/useansa/ansa",
+      "description": "Open-source, local-first keyboard launcher in the spirit of Raycast with app search, sealed clipboard history, snippets, scripts, window layouts, an offline calculator, and opt-in AI. In development for Windows 11 x64 with no published builds yet (build from source); Linux and macOS adapters exist in the tree but are not yet accepted."
     },
     {
       "name": "Darkline",
@@ -346,11 +360,25 @@
       "description": "A fork of Hex for Linux that adds voice commands: open apps, run searches and switch Hyprland workspaces."
     },
     {
+      "name": "Ansuz",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/stagefright5/ansuz",
+      "description": "GPU-rendered macOS media player built on a bundled libVLC 4.0 engine with hardware-accelerated HDR video, Spatial Audio, a command palette, a four-tab inspector, library and queue views, and per-video settings memory. Requires macOS 14+ on Apple silicon."
+    },
+    {
       "name": "Auxcord",
       "category": "Apps",
       "subcategory": "Media",
       "url": "https://github.com/Brendonovich/apps/tree/main/auxcord",
       "description": "Route audio between apps and devices on macOS, including a virtual device other apps can record from."
+    },
+    {
+      "name": "Cathode",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/andunieee/cathode",
+      "description": "Desktop YouTube client powered by yt-dlp and mpv with search, a download-backed offline queue, account-free subscriptions, collections, phone remote control via hyperb, Chromecast, optional DLNA and Jellyfin servers, and restricted mode. Builds for Linux, Windows, and Apple silicon macOS (unsigned)."
     },
     {
       "name": "Clip",
@@ -616,6 +644,13 @@
       "url": "https://github.com/nicognaW/runesweeper",
       "image": "https://raw.githubusercontent.com/nicognaW/runesweeper/main/assets/icon.png",
       "description": "Minesweeper with the rules and quirks of the Windows classic, drawn with springs, ripples, liquid-metal chrome, fire and shockwaves."
+    },
+    {
+      "name": "Shiv",
+      "category": "Apps",
+      "subcategory": "Games",
+      "url": "https://github.com/baxter-society/shiv",
+      "description": "Native Deadlock mod manager with catalog search, built-in CompLock integration, Vault-backed mod profiles, a ConVar editor, crosshair editor, post-patch mod repair, and opt-in Discord Rich Presence. For Linux, Windows, and experimental Apple silicon macOS (best tested on Linux)."
     },
     {
       "name": "Sigil",
