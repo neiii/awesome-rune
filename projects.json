@@ -594,6 +594,14 @@
       "description": "A macOS shortcut app that turns Caps Lock into a Meta key for arrows, input switching and an app-switching overlay."
     },
     {
+      "name": "Never Sleep for Windows",
+      "category": "Apps",
+      "subcategory": "System Utilities",
+      "url": "https://github.com/IlTeo285/never-sleep-windows",
+      "image": "https://raw.githubusercontent.com/IlTeo285/never-sleep-windows/main/assets/app-icon.png",
+      "description": "Keeps a Windows 11 PC awake while it's plugged in and pauses on battery, from a small settings window and a notification area icon. An unofficial Windows version of Never Sleep for Mac, with an unsigned x64 installer."
+    },
+    {
       "name": "Rune Explorer",
       "category": "Apps",
       "subcategory": "System Utilities",
