@@ -489,6 +489,13 @@
       "description": "Native Windows Stremio client."
     },
     {
+      "name": "Undaload",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/SwonDev/Undaload",
+      "description": "Native Apple Silicon macOS download manager and media library with an on-device AI assistant, procedurally drawn character, integrated player, ebook and comic readers, and open-content discovery. MIT."
+    },
+    {
       "name": "vidshow",
       "category": "Apps",
       "subcategory": "Media",
