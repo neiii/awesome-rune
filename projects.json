@@ -378,6 +378,7 @@
       "category": "Apps",
       "subcategory": "Media",
       "url": "https://github.com/andunieee/cathode",
+      "image": "https://raw.githubusercontent.com/andunieee/cathode/master/assets/io.github.andunieee.Cathode.svg",
       "description": "Desktop YouTube client powered by yt-dlp and mpv with search, a download-backed offline queue, account-free subscriptions, collections, phone remote control via hyperb, Chromecast, optional DLNA and Jellyfin servers, and restricted mode. Builds for Linux, Windows, and Apple silicon macOS (unsigned)."
     },
     {
