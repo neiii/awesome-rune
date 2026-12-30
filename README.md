@@ -23,25 +23,25 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/hex"><img src="https://raw.githubusercontent.com/anomalyco/hex/dev/.github/assets/hex-icon.png" width="96" height="96" alt=""></a><br>
 <a href="https://github.com/anomalyco/hex"><b>Hex</b></a><br>
-<img src="assets/stars/star-gold.png" height="32" align="middle" alt="12.4k stars"> <b>12.4k</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/hex.png?v=0d6d512a0e7f" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v3.9.1</code> 10d ago</sub><br>
+<img src="assets/stars/star-gold.png" height="32" align="middle" alt="12.6k stars"> <b>12.6k</b><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/hex.png?v=508eebb4d68a" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v3.9.1</code> 11d ago</sub><br>
 <sub>Local voice dictation for macOS, Windows and Linux.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/opencode-rune"><img src="https://github.com/anomalyco.png?size=128" width="96" height="96" alt=""></a><br>
 <a href="https://github.com/anomalyco/opencode-rune"><b>OpenCode (Rune)</b></a><br>
 <img src="assets/stars/star-gold.png" height="32" align="middle" alt="2.9k stars"> <b>2.9k</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/opencode-rune.png?v=4b57797bb5a1" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.0.0-dev-611</code> 13d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/opencode-rune.png?v=25cbb801ee63" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.0.0-dev-611</code> 14d ago</sub><br>
 <sub>The native Rune desktop app for OpenCode on macOS, Windows and Linux, and in the browser over WebGPU, plus session crates you can embed in other Rune apps. Published desktop builds are the dev channel, and there is no stable release.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/NeuralNomadsAI/CodeNomad"><img src="https://github.com/NeuralNomadsAI.png?size=128" width="96" height="96" alt=""></a><br>
 <a href="https://github.com/NeuralNomadsAI/CodeNomad"><b>CodeNomad</b></a><br>
 <img src="assets/stars/star-gold.png" height="32" align="middle" alt="2.7k stars"> <b>2.7k</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/codenomad.png?v=e2af2da18db8" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v2.1.2</code> 3d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/codenomad.png?v=79a57bf01e0c" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v2.1.2</code> 4d ago</sub><br>
 <sub>Native Rust workspace for OpenCode on Windows, macOS, Linux, WebAssembly, Android and iOS, with multi-project and remote-server tabs, Git worktrees and diffs, embedded web previews, voice input and panel extensions.</sub>
 </td>
 </tr>
@@ -66,16 +66,16 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/marcodenic/agentry"><img src="https://github.com/marcodenic.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/marcodenic/agentry"><b>Agentry</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="2 stars"> <b>2</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/agentry.png?v=68dd3bbc6531" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.2.0</code> 479d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/agentry.png?v=f992c0ce3eb3" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.2.0</code> 480d ago</sub><br>
 <sub>A free alpha floating panel for Apple Silicon Macs that tracks coding-agent jobs across projects: who needs an answer, what&#x27;s running, and which changes are ready for review.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/loukotal/better-review-app"><img src="https://raw.githubusercontent.com/loukotal/better-review-app/main/assets/AppIcon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/loukotal/better-review-app"><b>Better Review Desktop</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/better-review-desktop.png?v=294c11089418" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.9.2</code> 8d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/better-review-desktop.png?v=f920f77abc66" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.9.2</code> 9d ago</sub><br>
 <sub>Native macOS app for Better Review, with a menu bar, virtualized syntax-highlighted diffs and the web app&#x27;s AI review tools, without the Kanban board.</sub>
 </td>
 </tr>
@@ -84,24 +84,24 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/abrudtkuhl/calmtoad"><img src="https://raw.githubusercontent.com/abrudtkuhl/calmtoad/main/assets/toad-app-icon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/abrudtkuhl/calmtoad"><b>Calm Toad</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="3 stars"> <b>3</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/calm-toad.png?v=f296857501ab" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.30.0</code> 1d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/calm-toad.png?v=2adf656af260" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.31.0</code> today</sub><br>
 <sub>A desktop website crawler for SEO audits of one host&#x27;s titles, meta descriptions, headings, response codes, canonicals, images and links.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/webprofusion/certify-decoder"><img src="https://github.com/webprofusion.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/webprofusion/certify-decoder"><b>Certify Decoder</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="2 stars"> <b>2</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/certify-decoder.png?v=ecdd50544306" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>0.2.1</code> 11d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/certify-decoder.png?v=cd2f41b3f29b" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>0.2.1</code> 12d ago</sub><br>
 <sub>Pure-Rust desktop app for decoding, auditing and inspecting PEM, CRT, DER, KEY, CSR, CRL, PKCS#7/CMS, PKCS#12/PFX and OpenSSH files, with trust chain verification, an ASN.1 tree and hex view. Ships a Windows installer.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/NeuralNomadsAI/CodeNomad"><img src="https://github.com/NeuralNomadsAI.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/NeuralNomadsAI/CodeNomad"><b>CodeNomad</b></a><br>
 <img src="assets/stars/star-gold.png" height="32" align="middle" alt="2.7k stars"> <b>2.7k</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/codenomad.png?v=e2af2da18db8" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v2.1.2</code> 3d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/codenomad.png?v=79a57bf01e0c" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v2.1.2</code> 4d ago</sub><br>
 <sub>Native Rust workspace for OpenCode on Windows, macOS, Linux, WebAssembly, Android and iOS, with multi-project and remote-server tabs, Git worktrees and diffs, embedded web previews, voice input and panel extensions.</sub>
 </td>
 </tr>
@@ -111,22 +111,23 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/Dishant1804/Collate"><b>Collate</b></a><br>
 <img src="assets/stars/star-rose.png" height="32" align="middle" alt="20 stars"> <b>20</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/collate.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v1.8.0</code> 33d ago</sub><br>
+<sub><code>v1.8.0</code> 34d ago</sub><br>
 <sub>A lightweight git diff viewer for macOS and Linux that shows diffs, pull requests and issues, with a repository map and an agent that can make changes.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/Yazelix/eon/tree/edge/venus"><img src="https://github.com/Yazelix.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/Yazelix/eon/tree/edge/venus"><b>Eon</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="6 stars"> <b>6</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/eon.png?v=21747a9e1143" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.2.1</code> 3d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/eon.png?v=28c6f1f93612" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.2.1</code> 4d ago</sub><br>
 <sub>Alpha terminal workspace for AI coding agents, with tabs, panes and detachable sessions. On edge, Venus draws the window with Eon&#x27;s Rune fork; releases through v0.1.29 still use the earlier native host. For x86_64 Linux on native Wayland, plus an early Nix preview on Apple Silicon macOS 14+.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/genmuon/genmubot/tree/main/client-rune"><img src="https://raw.githubusercontent.com/genmuon/genmubot/main/client-rune/assets/icon-192.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/genmuon/genmubot/tree/main/client-rune"><b>Genmubot</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/genmubot.png?v=77b6e83dd038" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/genmubot.png?v=7a1b36af0489" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v1.0.26</code> today</sub><br>
 <sub>A local-first AI bot workbench for macOS, Windows and Linux, with sandboxed QuickJS widgets, a CRDT personal space and built-in IMAP, SMTP and POP3 mail. On Linux, rich HTML mail and document previews open in an external app. Drawn with Genmubot&#x27;s fork of Rune (AGPL-3.0).</sub>
 </td>
 </tr>
@@ -142,15 +143,15 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/onurceri/kilit"><img src="https://github.com/onurceri.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/onurceri/kilit"><b>Kilit</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/kilit.png?v=113d01fee457" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.1.0</code> 2d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/kilit.png?v=12a041132d52" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.1.0</code> 3d ago</sub><br>
 <sub>CLI, TUI, and native window that lets coding agents use API keys without seeing them, approving requests locally with per-project daily limits and host rules. Preview (v0.1.0), used on macOS and Linux; the Windows version is an untested beta.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/jer-k/layeredgit"><img src="https://github.com/jer-k.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/jer-k/layeredgit"><b>layeredgit</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/layeredgit.png?v=1479205fa45d" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/layeredgit.png?v=b8ccef451774" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A local macOS Git viewer that shows committed changes and uncommitted edits together in one diff, so you can review a branch without pushing.</sub>
 </td>
 </tr>
@@ -158,25 +159,25 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/moonframehq/moonframe"><img src="https://raw.githubusercontent.com/moonframehq/moonframe/main/assets/icon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/moonframehq/moonframe"><b>Moonframe</b></a><br>
-<img src="assets/stars/star-silver.png" height="32" align="middle" alt="159 stars"> <b>159</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/moonframe.png?v=5f7a650f158e" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v1.11.161</code> today</sub><br>
+<img src="assets/stars/star-silver.png" height="32" align="middle" alt="161 stars"> <b>161</b><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/moonframe.png?v=b233a3a43a08" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v1.11.202</code> today</sub><br>
 <sub>A native desktop app factory for malleable Rust and Luau apps that you or an agent reshape while they run, drawn with GPUI in releases and with an experimental Rune renderer from source.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/opencode-rune"><img src="https://github.com/anomalyco.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/opencode-rune"><b>OpenCode (Rune)</b></a><br>
 <img src="assets/stars/star-gold.png" height="32" align="middle" alt="2.9k stars"> <b>2.9k</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/opencode-rune.png?v=4b57797bb5a1" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.0.0-dev-611</code> 13d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/opencode-rune.png?v=25cbb801ee63" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.0.0-dev-611</code> 14d ago</sub><br>
 <sub>The native Rune desktop app for OpenCode on macOS, Windows and Linux, and in the browser over WebGPU, plus session crates you can embed in other Rune apps. Published desktop builds are the dev channel, and there is no stable release.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/esmworks/openrustbot/tree/main/apps/desktop"><img src="https://raw.githubusercontent.com/esmworks/openrustbot/main/assets/icon/icon-1024.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/esmworks/openrustbot/tree/main/apps/desktop"><b>OpenRustBot</b></a><br>
-<img src="assets/stars/star-rose.png" height="32" align="middle" alt="16 stars"> <b>16</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/openrustbot.png?v=e76ddf278a16" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.79.0</code> today</sub><br>
+<img src="assets/stars/star-rose.png" height="32" align="middle" alt="19 stars"> <b>19</b><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/openrustbot.png?v=cec17ea3e102" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.80.0</code> today</sub><br>
 <sub>Desktop app for OpenRustBot, an open-source team of AI bots that run agent CLIs such as Claude Code and Codex on your own server or computer, for Apple Silicon macOS, Windows x64 and Linux x64.</sub>
 </td>
 </tr>
@@ -185,15 +186,15 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/no-phux/phux/tree/main/clients/rune"><img src="https://raw.githubusercontent.com/no-phux/phux/main/clients/rune/packaging/AppIcon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/no-phux/phux/tree/main/clients/rune"><b>phux</b></a><br>
 <img src="assets/stars/star-rose.png" height="32" align="middle" alt="30 stars"> <b>30</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/phux.png?v=b6000011f075" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.192.9</code> today</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/phux.png?v=5a7bd4d319c1" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.192.10</code> today</sub><br>
 <sub>Alpha desktop client for phux, a terminal multiplexer whose server you can drive from code and that tracks which panes run a coding agent.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/TannerMidd/pi-pocket-desktop"><img src="https://github.com/TannerMidd.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/TannerMidd/pi-pocket-desktop"><b>Pi Pocket Desktop</b></a><br>
 <img src="assets/stars/star-rose.png" height="32" align="middle" alt="24 stars"> <b>24</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/pi-pocket-desktop.png?v=3ffcc237821b" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/pi-pocket-desktop.png?v=35a79c8dd2b5" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Alpha native desktop app for Pi Pocket that connects to a local, network or Tailscale server (or starts its own bundled server) with session views, streaming transcripts, subagent boards and a command launcher. Tested live on Linux x86_64; Apple silicon macOS and Windows x64 builds are CI-tested only.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -201,7 +202,7 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/mweinbach/prime-agent-ui"><b>Prime Agent Desktop</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="4 stars"> <b>4</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/prime-agent-desktop.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>desktop-v0.11.0</code> 53d ago</sub><br>
+<sub><code>desktop-v0.11.0</code> 54d ago</sub><br>
 <sub>Unofficial desktop client for Prime Agent that shares the CLI&#x27;s daemon, saved chats and provider credentials.</sub>
 </td>
 </tr>
@@ -211,22 +212,22 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/gooonzick/prism"><b>Prism</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="3 stars"> <b>3</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/prism.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.2.0</code> 48d ago</sub><br>
+<sub><code>v0.2.0</code> 49d ago</sub><br>
 <sub>A native macOS and Linux app, plus the prism CLI, that manages agent skills and MCP servers across Claude Code, Cursor, Codex and other agents, including on machines reached over ssh.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/shuv1337/rex-rune"><img src="https://raw.githubusercontent.com/shuv1337/rex-rune/master/resources/icons/128x128/apps/dev.shuv.rex-rune.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/shuv1337/rex-rune"><b>Rex Rune</b></a><br>
-<img src="assets/stars/star-silver.png" height="32" align="middle" alt="335 stars"> <b>335</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rex-rune.png?v=494544117e48" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.24.0</code> 3d ago</sub><br>
+<img src="assets/stars/star-silver.png" height="32" align="middle" alt="336 stars"> <b>336</b><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rex-rune.png?v=8121645b02b6" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.24.0</code> 4d ago</sub><br>
 <sub>Unofficial native client for Superlogical’s Rex terminal multiplexer, built in Rust on Rune. Linux-first, with macOS and Windows builds from source.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/lu-zero/rune-term"><img src="https://github.com/lu-zero.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/lu-zero/rune-term"><b>rune-term</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="2 stars"> <b>2</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-term.png?v=a1953435a075" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-term.png?v=37519a847492" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A terminal emulator built on Rune over librio, with tabs, splits, search and scrollback. The app is not published yet.</sub>
 </td>
 </tr>
@@ -236,14 +237,14 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/voxtellai/softphone-use"><b>softphone-use</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="1 stars"> <b>1</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/softphone-use.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.1.0</code> 39d ago</sub><br>
+<sub><code>v0.1.0</code> 40d ago</sub><br>
 <sub>A SIP softphone for macOS, Linux and Windows that coding agents control through an HTTP API or an MCP server, with a native window for calls, SIP traces and transcripts of agent calls.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/cmdr-chara/Rust-Synara/tree/Rune/rust/shell"><img src="https://raw.githubusercontent.com/cmdr-chara/Rust-Synara/Rune/rust/shell/assets/app-icon-dark.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/cmdr-chara/Rust-Synara/tree/Rune/rust/shell"><b>Synara (Rune)</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="8 stars"> <b>8</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/synara-rune.png?v=6b6078c50ee3" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/synara-rune.png?v=bdb3eedf6dd8" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Upcoming native Rune replacement for Synara&#x27;s Electron shell: a local-first desktop workspace for coding agents. The port is still in progress.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -263,23 +264,23 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/useansa/ansa"><img src="https://github.com/useansa.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/useansa/ansa"><b>Ansa</b></a><br>
-<img src="assets/stars/star-rose.png" height="32" align="middle" alt="11 stars"> <b>11</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/ansa.png?v=f7eb2b6f90ca" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="assets/stars/star-rose.png" height="32" align="middle" alt="12 stars"> <b>12</b><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/ansa.png?v=0291c2e09fad" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Open-source, local-first keyboard launcher in the spirit of Raycast with app search, sealed clipboard history, snippets, scripts, window layouts, an offline calculator, and opt-in AI. In development for Windows 11 x64 with no published builds yet (build from source); Linux and macOS adapters exist in the tree but are not yet accepted.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/darkline"><img src="https://github.com/anomalyco.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/darkline"><b>Darkline</b></a><br>
-<img src="assets/stars/star-gold.png" height="32" align="middle" alt="2.1k stars"> <b>2.1k</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/darkline.png?v=d0ec13ecbd6d" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v1.9.4</code> today</sub><br>
+<img src="assets/stars/star-gold.png" height="32" align="middle" alt="2.2k stars"> <b>2.2k</b><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/darkline.png?v=25c52e00020d" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v1.9.13</code> today</sub><br>
 <sub>A free, native Rust PDF reader and editor from Anomaly with tabs, text selection and search, OCR for scans and images, page editing, markup, forms, signatures and a matching `darkline` CLI for scripts and agents. No AI features.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/deadbolt"><img src="https://raw.githubusercontent.com/anomalyco/deadbolt/dev/extension/static/icons/icon-128.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/deadbolt"><b>Deadbolt</b></a><br>
 <img src="assets/stars/star-gold.png" height="32" align="middle" alt="1.1k stars"> <b>1.1k</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/deadbolt.png?v=d175ccc27b0f" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/deadbolt.png?v=3ca24202580f" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A decentralized password manager: devices sync directly over iroh and join by pairing, with no accounts or servers.</sub>
 </td>
 </tr>
@@ -289,14 +290,14 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/vangheem/dullview"><b>dullview</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/dullview.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.1.1</code> 33d ago</sub><br>
+<sub><code>v0.1.1</code> 34d ago</sub><br>
 <sub>A folder of Markdown files as a slide deck, with templates, PowerPoint template import and live reload. Prebuilt for macOS and Linux x86_64.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/JOYCEQL/Echo"><img src="https://raw.githubusercontent.com/JOYCEQL/Echo/main/docs/images/echo-icon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/JOYCEQL/Echo"><b>Echo</b></a><br>
 <img src="assets/stars/star-rose.png" height="32" align="middle" alt="31 stars"> <b>31</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/echo.png?v=4a8a914fc4f6" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/echo.png?v=3c3644681666" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.0.10</code> 7d ago</sub><br>
 <sub>An offline native desktop app for macOS 13 or later and Windows 10 1809 or later (x64) that organizes Markdown documents and hand-drawn whiteboards in spaces, with no account.</sub>
 </td>
@@ -312,24 +313,24 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/elarisbrowser/elaris"><img src="https://github.com/elarisbrowser.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/elarisbrowser/elaris"><b>Elaris</b></a><br>
-<img src="assets/stars/star-silver.png" height="32" align="middle" alt="435 stars"> <b>435</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/elaris.png?v=c73d88be4818" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.4.0</code> today</sub><br>
+<img src="assets/stars/star-silver.png" height="32" align="middle" alt="441 stars"> <b>441</b><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/elaris.png?v=9f45e2bd84a6" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.4.0</code> 1d ago</sub><br>
 <sub>An early cross-platform browser shell that opens a native window with an editable address bar and an empty content area.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/MRL-00/folio"><img src="https://raw.githubusercontent.com/MRL-00/folio/main/assets/AppIcon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/MRL-00/folio"><b>Folio</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/folio.png?v=6499a016f8e3" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.2.6</code> 5d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/folio.png?v=cf07fffbc0c2" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.2.6</code> 6d ago</sub><br>
 <sub>A macOS 13 or later viewer (Apple silicon download) for PDFs, Markdown, HTML, CSV, JSON and text that edits Markdown, fills and signs PDF forms, and includes an agent panel using the claude and codex CLIs.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/grim"><img src="https://raw.githubusercontent.com/anomalyco/grim/main/assets/icon/grim-icon-mac-1024.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/grim"><b>Grim</b></a><br>
 <img src="assets/stars/star-silver.png" height="32" align="middle" alt="144 stars"> <b>144</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/grim.png?v=51267f8a8df7" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/grim.png?v=0df4468c5a19" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A multiplayer Markdown notebook for people and agents, with notes stored in Git and a native Mac app.</sub>
 </td>
 </tr>
@@ -337,9 +338,9 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/hex"><img src="https://raw.githubusercontent.com/anomalyco/hex/dev/.github/assets/hex-icon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/hex"><b>Hex</b></a><br>
-<img src="assets/stars/star-gold.png" height="32" align="middle" alt="12.4k stars"> <b>12.4k</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/hex.png?v=0d6d512a0e7f" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v3.9.1</code> 10d ago</sub><br>
+<img src="assets/stars/star-gold.png" height="32" align="middle" alt="12.6k stars"> <b>12.6k</b><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/hex.png?v=508eebb4d68a" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v3.9.1</code> 11d ago</sub><br>
 <sub>Local voice dictation for macOS, Windows and Linux.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -347,15 +348,15 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/mokmok-dev/koe"><b>koe</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/koe.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v2026.11.4</code> 44d ago</sub><br>
+<sub><code>v2026.11.4</code> 45d ago</sub><br>
 <sub>A privacy-first recorder with on-device transcription, system audio and microphone capture, and a menu bar HUD.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/shiroyasha9/kotoba"><img src="https://raw.githubusercontent.com/shiroyasha9/kotoba/main/design/icon/source/app-icon-dark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/shiroyasha9/kotoba"><b>Kotoba</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="3 stars"> <b>3</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/kotoba.png?v=8dea6f6d2a31" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.6.1</code> 26d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/kotoba.png?v=f04e1e65aa0e" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.6.1</code> 27d ago</sub><br>
 <sub>Native macOS menu bar dictation: tap a chord, speak, and the transcript is pasted in about a second.</sub>
 </td>
 </tr>
@@ -364,23 +365,23 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/ifsheldon/lanti"><img src="https://raw.githubusercontent.com/ifsheldon/lanti/lanti/apps/desktop/assets/icon/png/icon-256.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/ifsheldon/lanti"><b>Lanti</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="6 stars"> <b>6</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/lanti.png?v=f2db0fb71fba" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.1.3</code> today</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/lanti.png?v=dbe299a6e0f2" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.1.3</code> 1d ago</sub><br>
 <sub>A reference manager and PDF reader built on Darkline, a lightweight Zotero alternative for macOS, Windows and Linux. Each library is a plain folder that Git can diff, with a matching `lanti` CLI for scripts and agents.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/jmariasanchez/max-reader"><img src="https://github.com/jmariasanchez.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/jmariasanchez/max-reader"><b>Max Reader</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="1 stars"> <b>1</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/max-reader.png?v=b035052639c6" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/max-reader.png?v=e89bb0839353" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Native macOS app for reading and listening to local PDFs and EPUBs with offline speech, OCR, audiobook export and no account or server. Version 0.1.0 is a source release for Apple silicon.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/raythurman2386/muninn"><img src="https://github.com/raythurman2386.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/raythurman2386/muninn"><b>Muninn</b></a><br>
 <img src="assets/stars/star-rose.png" height="32" align="middle" alt="13 stars"> <b>13</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/muninn.png?v=2d08eb6dc756" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.22.1</code> 2d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/muninn.png?v=a2f1f99f4ab5" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.22.1</code> 3d ago</sub><br>
 <sub>A local-first Markdown notes app with wikilinks, a graph view and Omarchy theming.</sub>
 </td>
 </tr>
@@ -389,24 +390,24 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/cris7ian/polish"><img src="https://raw.githubusercontent.com/cris7ian/polish/main/assets/polish-logo.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/cris7ian/polish"><b>Polish</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/polish.png?v=a154de7ce391" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v1.3.0</code> 39d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/polish.png?v=2c5c72601e14" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v1.3.0</code> 40d ago</sub><br>
 <sub>A small macOS writing app: select text, click a button, and an OpenAI model tidies it. Installs via Homebrew (cris7ian/tap/polish).</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/bjarneo/quire/tree/main/desktop"><img src="https://raw.githubusercontent.com/bjarneo/quire/main/assets/brand/mark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/bjarneo/quire/tree/main/desktop"><b>Quire</b></a><br>
 <img src="assets/stars/star-rose.png" height="32" align="middle" alt="91 stars"> <b>91</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/quire.png?v=aa152c01dd0e" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.5.12</code> today</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/quire.png?v=f184d8a702c4" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.5.12</code> 1d ago</sub><br>
 <sub>A note editor for a plain folder of Markdown files, with a Rune desktop app and an Android app.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/Raghav-Kochhar/rune-decks"><img src="https://github.com/Raghav-Kochhar.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/Raghav-Kochhar/rune-decks"><b>Rune Deck</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-deck.png?v=c13306a14b3e" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v1.0.0</code> 13d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-deck.png?v=90d8b7c7832d" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v1.0.0</code> 14d ago</sub><br>
 <sub>A native presentation engine for decks that AI agents write as typed JSON: 30 layouts, headless checks for overflow, contrast and missing glyphs, and PNG, vector PDF and HTML export from one `deck` binary with an MCP server. Prebuilt for Linux x86_64 and Windows.</sub>
 </td>
 </tr>
@@ -415,23 +416,23 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/nerhZ/Runecall"><img src="https://raw.githubusercontent.com/nerhZ/Runecall/main/packaging/linux/runecall.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/nerhZ/Runecall"><b>Runecall</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="1 stars"> <b>1</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/runecall.png?v=d9ea643d62eb" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.15.0</code> 1d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/runecall.png?v=1b935d745a84" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.17.0</code> today</sub><br>
 <sub>A fast, keyboard-first command launcher and overlay for Windows and Linux with a signed plugin marketplace, clipboard history, instant math/unit/color/weather evaluation, file search, emoji and emoticons, and themes.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/lassejlv/runtion"><img src="https://raw.githubusercontent.com/lassejlv/runtion/main/packaging/icon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/lassejlv/runtion"><b>Runtion</b></a><br>
-<img src="assets/stars/star-rose.png" height="32" align="middle" alt="52 stars"> <b>52</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/runtion.png?v=77890409cb73" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.5.1</code> 10d ago</sub><br>
+<img src="assets/stars/star-rose.png" height="32" align="middle" alt="53 stars"> <b>53</b><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/runtion.png?v=eb88f1c3de26" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.5.1</code> 11d ago</sub><br>
 <sub>A native Notion client in Rust, drawn on the GPU with Rune. One binary for macOS, Windows and Linux.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/JohnDeeZimmermann/rusty-pencil"><img src="https://raw.githubusercontent.com/JohnDeeZimmermann/rusty-pencil/main/assets/icon.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/JohnDeeZimmermann/rusty-pencil"><b>rusty-pencil</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="1 stars"> <b>1</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rusty-pencil.png?v=2f60aec5814c" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rusty-pencil.png?v=078c8592a610" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A cosy, hand-drawn, local-first whiteboard in the spirit of Excalidraw.</sub>
 </td>
 </tr>
@@ -440,23 +441,23 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/vadzimshpak/tim-tracker"><img src="https://raw.githubusercontent.com/vadzimshpak/tim-tracker/master/assets/tim.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/vadzimshpak/tim-tracker"><b>TiM</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="2 stars"> <b>2</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/tim.png?v=32ceb0ecc195" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v1.0.0</code> 5d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/tim.png?v=fdd4ab852bd7" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v1.0.0</code> 6d ago</sub><br>
 <sub>A local-first time tracker for freelancers with an interactive timeline, multi-currency earnings, SQLite storage and PDF reports powered by Typst.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/duketopceo/WordInk"><img src="https://github.com/duketopceo.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/duketopceo/WordInk"><b>WordInk</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="2 stars"> <b>2</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/wordink.png?v=350811befe2f" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>desktop-v1.0.3</code> 24d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/wordink.png?v=c9917d57f2d8" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>desktop-v1.0.3</code> 25d ago</sub><br>
 <sub>AI-powered speech-to-text using Groq&#x27;s API, a Wispr Flow alternative.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/0xQuerencia/x"><img src="https://github.com/0xQuerencia.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/0xQuerencia/x"><b>X</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/x.png?v=bc6d4fbf9fc9" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/x.png?v=bc181df39370" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A fork of Hex for Linux that adds voice commands: open apps, run searches and switch Hyprland workspaces.</sub>
 </td>
 </tr>
@@ -470,8 +471,8 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/stagefright5/ansuz"><img src="https://github.com/stagefright5.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/stagefright5/ansuz"><b>Ansuz</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="1 stars"> <b>1</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/ansuz.png?v=0b7866df7138" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.2.2</code> 2d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/ansuz.png?v=4f35fd36a1e8" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.2.2</code> 3d ago</sub><br>
 <sub>GPU-rendered macOS media player built on a bundled libVLC 4.0 engine with hardware-accelerated HDR video, Spatial Audio, a command palette, a four-tab inspector, library and queue views, and per-video settings memory. Requires macOS 14+ on Apple silicon.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -479,15 +480,15 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/Brendonovich/apps/tree/main/auxcord"><b>Auxcord</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="7 stars"> <b>7</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/auxcord.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.0.10</code> 67d ago</sub><br>
+<sub><code>v0.0.10</code> 68d ago</sub><br>
 <sub>Route audio between apps and devices on macOS, including a virtual device other apps can record from.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/andunieee/cathode"><img src="https://github.com/andunieee.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/andunieee/cathode"><b>Cathode</b></a><br>
-<img src="assets/stars/star-rose.png" height="32" align="middle" alt="39 stars"> <b>39</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/cathode.png?v=0a7e4f2af3e1" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.6.2</code> 1d ago</sub><br>
+<img src="assets/stars/star-rose.png" height="32" align="middle" alt="40 stars"> <b>40</b><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/cathode.png?v=2774d32ce1f2" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.6.2</code> 2d ago</sub><br>
 <sub>Desktop YouTube client powered by yt-dlp and mpv with search, a download-backed offline queue, account-free subscriptions, collections, phone remote control via hyperb, Chromecast, optional DLNA and Jellyfin servers, and restricted mode. Builds for Linux, Windows, and Apple silicon macOS (unsigned).</sub>
 </td>
 </tr>
@@ -497,14 +498,14 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/anomalyco/clip"><b>Clip</b></a><br>
 <img src="assets/stars/star-rose.png" height="32" align="middle" alt="34 stars"> <b>34</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/clip.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.8.0</code> 54d ago</sub><br>
+<sub><code>v0.8.0</code> 55d ago</sub><br>
 <sub>Double-tap ⌃ to record your screen, then trim, crop and paste. For macOS.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/flicks"><img src="https://raw.githubusercontent.com/anomalyco/flicks/main/assets/brand/app-icon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/flicks"><b>Flicks</b></a><br>
-<img src="assets/stars/star-rose.png" height="32" align="middle" alt="39 stars"> <b>39</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/flicks.png?v=d77485652b6d" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="assets/stars/star-rose.png" height="32" align="middle" alt="41 stars"> <b>41</b><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/flicks.png?v=7a1dfd898acf" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A lightweight Plex alternative: servers own your folders, and the app merges any number of them into one library. No account, nothing hosted.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -533,7 +534,7 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/kitlangton/psychopomp"><img src="https://github.com/kitlangton.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/kitlangton/psychopomp"><b>Psychopomp</b></a><br>
-<img src="assets/stars/star-silver.png" height="32" align="middle" alt="465 stars"> <b>465</b><br>
+<img src="assets/stars/star-silver.png" height="32" align="middle" alt="463 stars"> <b>463</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/psychopomp.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Code-first motion graphics: a small Rust program describes a scene, rendered as 1080p60 video with motion blur or played as an interactive presentation.</sub>
 </td>
@@ -543,8 +544,8 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/lifk/Runefin"><img src="https://raw.githubusercontent.com/lifk/Runefin/main/Assets/Icon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/lifk/Runefin"><b>Runefin</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="1 stars"> <b>1</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/runefin.png?v=87cb4f01ca83" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.5.1</code> 26d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/runefin.png?v=29310befd191" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.5.1</code> 27d ago</sub><br>
 <sub>Unofficial Jellyfin client with a desktop and a 10-foot TV layout, a zero-copy GStreamer player and Live TV.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -552,15 +553,15 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/maharshi365/scry"><b>Scry</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/scry.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.1.16</code> 53d ago</sub><br>
+<sub><code>v0.1.16</code> 54d ago</sub><br>
 <sub>A native streaming app for movies and TV, with Stremio add-on support and a built-in player.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/alii/sleeve"><img src="https://github.com/alii.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/alii/sleeve"><b>Sleeve</b></a><br>
 <img src="assets/stars/star-rose.png" height="32" align="middle" alt="22 stars"> <b>22</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/sleeve.png?v=6982fe424e86" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>build-19</code> 13d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/sleeve.png?v=cc0801612ce2" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>build-19</code> 14d ago</sub><br>
 <sub>Fast DJ USB export software for a rekordbox library, a Rekordbox alternative.</sub>
 </td>
 </tr>
@@ -569,8 +570,8 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/LeoSM-07/splice"><img src="https://raw.githubusercontent.com/LeoSM-07/splice/main/macos/AppIcon.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/LeoSM-07/splice"><b>Splice</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/splice.png?v=6226df1c79f1" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.8.4</code> 1d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/splice.png?v=6fad327449ff" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.8.4</code> 2d ago</sub><br>
 <sub>A minimal Jellyfin client; this repository is the macOS desktop edition, and the README also describes a web MVP and an initial iOS port.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -578,15 +579,15 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/lopezlav/spotseek/tree/main/ui"><b>Spotseek</b></a><br>
 <img src="assets/stars/star-rose.png" height="32" align="middle" alt="84 stars"> <b>84</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/spotseek.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.2.4</code> 49d ago</sub><br>
+<sub><code>v0.2.4</code> 50d ago</sub><br>
 <sub>Desktop app that downloads Spotify playlists, albums and tracks as mp3 from Soulseek, with YouTube Music for the gaps and a local service for Mixxx progressive playback.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/caulifluoride/stereo"><img src="https://raw.githubusercontent.com/caulifluoride/stereo/master/assets/stereo.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/caulifluoride/stereo"><b>stereo</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="3 stars"> <b>3</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/stereo.png?v=26e528693135" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.1.0</code> 37d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/stereo.png?v=f25f981a1b11" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.1.0</code> 38d ago</sub><br>
 <sub>A music player in the spirit of the old iTunes, with Party Shuffle and other niceties.</sub>
 </td>
 </tr>
@@ -595,7 +596,7 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/isthatyousaf/stremio-rune"><img src="https://raw.githubusercontent.com/isthatyousaf/stremio-rune/main/assets/icon.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/isthatyousaf/stremio-rune"><b>Stremio Rune (Linux)</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/stremio-rune-linux.png?v=62bf708f636d" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/stremio-rune-linux.png?v=de96c3c3bfe5" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>An early native Stremio client for x86-64 Linux (Wayland and X11), built on Stremio Core and libmpv; expect bugs.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -619,7 +620,7 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/Utility-Gods/wholeseek"><b>Wholeseek</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="1 stars"> <b>1</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/wholeseek.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.1.6</code> 44d ago</sub><br>
+<sub><code>v0.1.6</code> 45d ago</sub><br>
 <sub>A native Linux Soulseek client that plays a track while it downloads, and saves the file only if you keep it.</sub>
 </td>
 </tr>
@@ -647,8 +648,8 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/nathbns/clicke"><img src="https://github.com/nathbns.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/nathbns/clicke"><b>Clické</b></a><br>
 <img src="assets/stars/star-rose.png" height="32" align="middle" alt="48 stars"> <b>48</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/clicke.png?v=e0a4b083653d" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v4.0.1</code> 8d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/clicke.png?v=2aa1106ef150" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v4.0.1</code> 9d ago</sub><br>
 <sub>A free, open-source macOS 26.1+ menu bar screenshot app with styled backgrounds, frames, shadows, annotations, on-device redaction and OCR, scrolling capture, QR scanning, and searchable history.</sub>
 </td>
 </tr>
@@ -658,15 +659,15 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/nocdn/drive-mount"><b>Cloud Drive Mount</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/cloud-drive-mount.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v1.0.4</code> 33d ago</sub><br>
+<sub><code>v1.0.4</code> 34d ago</sub><br>
 <sub>Mount cloud storage (B2, Google Drive, seedboxes) as local drives on macOS and Windows, powered by rclone.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/nonlog/Conduit/tree/master/windows/conduit-rune"><img src="https://raw.githubusercontent.com/nonlog/Conduit/master/windows/conduit-daemon/assets/conduit-icon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/nonlog/Conduit/tree/master/windows/conduit-rune"><b>Conduit</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/conduit.png?v=b1adc9dbbf2d" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.1.69</code> 1d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/conduit.png?v=728197a2eec2" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.1.69</code> 2d ago</sub><br>
 <sub>A small Android ↔ Windows companion for clipboard sync, notifications, file transfer and photo capture toasts.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -689,16 +690,16 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/mynameistito/faderbird"><img src="https://raw.githubusercontent.com/mynameistito/faderbird/main/assets/brand/faderbird.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/mynameistito/faderbird"><b>faderbird</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="2 stars"> <b>2</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/faderbird.png?v=f89bd6fa8007" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.10.0</code> 2d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/faderbird.png?v=466a42e703cf" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.10.0</code> 3d ago</sub><br>
 <sub>A free desktop audio mixer with per-source processing, separate monitor and audience mixes, EQ and VST3 inserts, and a virtual mic on Windows: installers for Windows x64, Apple silicon macOS and Ubuntu 24.04, with an experimental audio backend on macOS and Linux and hardware testing only on Windows.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/hokum"><img src="https://github.com/anomalyco.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/hokum"><b>Hokum</b></a><br>
-<img src="assets/stars/star-silver.png" height="32" align="middle" alt="279 stars"> <b>279</b><br>
+<img src="assets/stars/star-silver.png" height="32" align="middle" alt="280 stars"> <b>280</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/hokum.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.1.3</code> 61d ago</sub><br>
+<sub><code>v0.1.3</code> 62d ago</sub><br>
 <sub>A Wayland control center for notifications, sound and Bluetooth, drawn with Rune.</sub>
 </td>
 </tr>
@@ -708,14 +709,14 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/its4lion/LobbyLocker"><b>LobbyLocker</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="5 stars"> <b>5</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/lobbylocker.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.1.2</code> 37d ago</sub><br>
+<sub><code>v0.1.2</code> 38d ago</sub><br>
 <sub>A beta game server region blocker for Windows 11 and Linux: block unwanted servers for CS2, Deadlock, Overwatch 2, Dead by Daylight, Rocket League (beta), or a custom game.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/ItsPotatoTime/Lyre/tree/main/rune-ui"><img src="https://raw.githubusercontent.com/ItsPotatoTime/Lyre/main/packaging/icons/icon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/ItsPotatoTime/Lyre/tree/main/rune-ui"><b>Lyre</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="5 stars"> <b>5</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/lyre.png?v=bcbb72416620" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/lyre.png?v=efa1d83ba9ce" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.4.3</code> 12d ago</sub><br>
 <sub>A file manager styled like Windows 11 Explorer for Linux and Windows.</sub>
 </td>
@@ -723,7 +724,7 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/OnFireByte/Mojito"><img src="https://raw.githubusercontent.com/OnFireByte/Mojito/main/docs/icon/AppIcon.iconset/icon_128x128.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/OnFireByte/Mojito"><b>Mojito</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/mojito.png?v=8e754c59e654" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/mojito.png?v=bf48fa2291b2" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A macOS shortcut app that turns Caps Lock into a Meta key for arrows, input switching and an app-switching overlay.</sub>
 </td>
 </tr>
@@ -732,14 +733,14 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/p4cs-974/rune-explorer"><img src="https://github.com/p4cs-974.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/p4cs-974/rune-explorer"><b>Rune Explorer</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="1 stars"> <b>1</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-explorer.png?v=0fabe03fd97f" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-explorer.png?v=f1ea5d85a492" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A macOS file explorer with Finder-style shortcuts, a command palette, tabs, split panes, a preview panel with embedded QuickLook fallback, and file operations with undo/redo.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/threehymns/sheath"><img src="https://github.com/threehymns.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/threehymns/sheath"><b>Sheath</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="1 stars"> <b>1</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/sheath.png?v=6a70e4b8a280" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/sheath.png?v=7ee812900f83" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A cross-platform file manager with a reorderable sidebar, live recursive search, previews and an inspector.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -755,8 +756,8 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/grok-insider/veil"><img src="https://raw.githubusercontent.com/grok-insider/veil/master/packaging/windows/assets/veil-icon.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/grok-insider/veil"><b>Veil</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="2 stars"> <b>2</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/veil.png?v=13f3c0e44484" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.1.0</code> 28d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/veil.png?v=c72275641c4d" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.1.0</code> 29d ago</sub><br>
 <sub>A freeze-first screenshot tool with annotation, pinning, scrolling capture and screen recording, for Hyprland, Sway, Niri, KDE Plasma 6, wlroots, COSMIC and Windows 10/11. GNOME and X11 are not supported.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -770,8 +771,8 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/simosako/zeropane"><img src="https://raw.githubusercontent.com/simosako/zeropane/main/assets/AppIcon-256.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/simosako/zeropane"><b>zeropane</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/zeropane.png?v=1e1ea1862b98" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.5.5</code> 1d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/zeropane.png?v=667ab7395d61" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.5.5</code> 2d ago</sub><br>
 <sub>A lightweight, keyboard-first dual-pane file manager for macOS 13 or later, inspired by Midnight Commander.</sub>
 </td>
 </tr>
@@ -792,16 +793,16 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/baxter-society/shiv"><img src="https://github.com/baxter-society.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/baxter-society/shiv"><b>Shiv</b></a><br>
 <img src="assets/stars/star-rose.png" height="32" align="middle" alt="15 stars"> <b>15</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/shiv.png?v=158f27ebd897" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.34.0</code> 5d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/shiv.png?v=5d8ecb9277ab" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.34.0</code> 6d ago</sub><br>
 <sub>Native Deadlock mod manager with catalog search, built-in CompLock integration, Vault-backed mod profiles, a ConVar editor, crosshair editor, post-patch mod repair, and opt-in Discord Rich Presence. For Linux, Windows, and experimental Apple silicon macOS (best tested on Linux).</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/superuserkalo/sigil/tree/main/rust/crates/desktop"><img src="https://raw.githubusercontent.com/superuserkalo/sigil/main/rust/crates/desktop/assets/brand/app-icon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/superuserkalo/sigil/tree/main/rust/crates/desktop"><b>Sigil</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="2 stars"> <b>2</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/sigil.png?v=00bfbbbe5a71" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.2.1</code> 2d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/sigil.png?v=e146e94b5dd4" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.2.1</code> 3d ago</sub><br>
 <sub>A free, open-source mod manager and launcher for Deadlock. Windows is the main platform; Linux and macOS builds are unsigned and not verified with a real game install.</sub>
 </td>
 </tr>
@@ -816,7 +817,7 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/RyanLatimer/carterai"><b>CarterAI</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="0 stars"> <b>0</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/carterai.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.1.0</code> 56d ago</sub><br>
+<sub><code>v0.1.0</code> 57d ago</sub><br>
 <sub>Minimal local GPT-2 chat for Apple Silicon with Metal inference and rune-kit components.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -834,24 +835,24 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/GrenAnHao/antd-rune"><img src="https://github.com/GrenAnHao.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/GrenAnHao/antd-rune"><b>antd-rune</b></a><br>
-<img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="3 stars"> <b>3</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/antd-rune.png?v=3e8de87e7047" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v1.0.1</code> today</sub><br>
+<img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="6 stars"> <b>6</b><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/antd-rune.png?v=69734c6d56c9" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v1.0.4</code> today</sub><br>
 <sub>All 71 Ant Design v6 components, rendered natively on the GPU with Rune.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/ajac-zero/openui-rune"><img src="https://github.com/ajac-zero.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/ajac-zero/openui-rune"><b>openui-rune</b></a><br>
-<img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="1 stars"> <b>1</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/openui-rune.png?v=208c639fd4e2" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.1.0</code> 14d ago</sub><br>
+<img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="2 stars"> <b>2</b><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/openui-rune.png?v=150d1216c72c" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.1.0</code> 15d ago</sub><br>
 <sub>A native renderer that streams OpenUI Lang into Rune UI.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/protocol-works/relic/tree/main/crates/relic-rune"><img src="https://github.com/protocol-works.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/protocol-works/relic/tree/main/crates/relic-rune"><b>Relic</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="8 stars"> <b>8</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/relic.png?v=baff8f9e1c53" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/relic.png?v=53d5935be5b3" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A small, portable Three.js-style 3D engine for Rust, with a Rune bridge for zero-copy 3D viewports inside Rune UIs. Pre-release (0.1.0-dev).</sub>
 </td>
 </tr>
@@ -860,20 +861,20 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/OvertakeWin/rune-bot-avatar"><img src="https://github.com/OvertakeWin.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/OvertakeWin/rune-bot-avatar"><b>rune-bot-avatar</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="1 stars"> <b>1</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-bot-avatar.png?v=c69f63503f55" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-bot-avatar.png?v=ed399b84c809" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Native GPU rendering of layered bot-avatar packs in Rune apps: v1 back, face, hair and eyes layers, with relief, head turns, eye tracking and expressions.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/mohamedaminetebini/rune-flow"><img src="https://github.com/mohamedaminetebini.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/mohamedaminetebini/rune-flow"><b>rune-flow</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="1 stars"> <b>1</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-flow.png?v=ca9baf49849a" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-flow.png?v=4310ed0cce3d" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A node-based editor for Rune, inspired by React Flow, where your app owns the nodes, edges and viewport. Early (0.1); the API may change between minor versions.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/rune/tree/dev/crates/rune-fx"><img src="assets/rune-mark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/rune/tree/dev/crates/rune-fx"><b>rune-fx</b></a><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-fx.png?v=f0e0e5f9d7f6" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-fx.png?v=cfe486d344ff" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Official effect layers: glow, pulses, electricity, fire, motion blur, distortion, and fills such as liquid metal and mesh gradients.</sub>
 </td>
 </tr>
@@ -881,19 +882,19 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/rune/tree/dev/crates/rune-kit"><img src="assets/rune-mark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/rune/tree/dev/crates/rune-kit"><b>rune-kit</b></a><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-kit.png?v=a95f307786ba" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-kit.png?v=01d71003bfa8" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Official generic, themable components that read only semantic tokens, with the names and variants of `@opencode/ui`.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/rune/tree/dev/crates/rune-knobs"><img src="assets/rune-mark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/rune/tree/dev/crates/rune-knobs"><b>rune-knobs</b></a><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-knobs.png?v=b37b7d9e2e94" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-knobs.png?v=f64a87dc0e92" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Official live tuning values: named knobs in groups, and the ⌘⇧K panel that tunes them.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/rune/tree/dev/crates/rune-light"><img src="assets/rune-mark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/rune/tree/dev/crates/rune-light"><b>rune-light</b></a><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-light.png?v=1020e50c4ae8" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-light.png?v=83632ed6ec8c" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Official real-time lighting for UIs: SDF soft shadows, bevel normals, god rays and radiance-cascade GI.</sub>
 </td>
 </tr>
@@ -901,7 +902,7 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/rune/tree/dev/crates/rune-mac"><img src="assets/rune-mark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/rune/tree/dev/crates/rune-mac"><b>rune-mac</b></a><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-mac.png?v=13c2834b8540" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-mac.png?v=731d8e5865fc" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Official macOS helpers: remembered window frames, full screen, quiet relaunches and system notifications.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -914,7 +915,7 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/rune/tree/dev/crates/rune-mermaid"><img src="assets/rune-mark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/rune/tree/dev/crates/rune-mermaid"><b>rune-mermaid</b></a><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-mermaid.png?v=1fe59d5bff9f" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-mermaid.png?v=9d4b1e72121b" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Official native Mermaid diagrams: flowcharts, sequence diagrams and state diagrams drawn with Rune shapes and text.</sub>
 </td>
 </tr>
@@ -922,13 +923,13 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/rune/tree/dev/crates/rune-motion"><img src="assets/rune-mark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/rune/tree/dev/crates/rune-motion"><b>rune-motion</b></a><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-motion.png?v=7ad1b5659a77" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-motion.png?v=39b88195f37f" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Official animation runtime: analytic springs, retargetable tracks, presence, layout and matched-geometry animation.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/rune/tree/dev/themes/opencode"><img src="assets/rune-mark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/rune/tree/dev/themes/opencode"><b>rune-theme-opencode</b></a><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-theme-opencode.png?v=9faf45db9562" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-theme-opencode.png?v=498fb395f7a8" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Official OpenCode theme that supplies rune-kit&#x27;s semantic tokens.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -949,8 +950,8 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <a href="https://github.com/fatihuzuntas/unhusk"><img src="https://raw.githubusercontent.com/fatihuzuntas/unhusk/main/docs/assets/logo.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/fatihuzuntas/unhusk"><b>unhusk</b></a><br>
 <img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="3 stars"> <b>3</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/unhusk.png?v=b7986329299a" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.1.0</code> 4d ago</sub><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/unhusk.png?v=4ce590762e02" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.1.0</code> 5d ago</sub><br>
 <sub>Command-line checker for Electron apps ported to Rune: it plays the same steps in both and reports every screen, word and style that differs. It does not translate code.</sub>
 </td>
 </tr>
@@ -963,13 +964,13 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/rune/blob/dev/crates/rune/README.md"><img src="assets/rune-mark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/rune/blob/dev/crates/rune/README.md"><b>Rune documentation</b></a><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-documentation.png?v=ad13be2de392" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-documentation.png?v=b409c44814b6" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>The official guide to Rune&#x27;s elements, layout, input, motion and headless testing.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/rune/tree/dev/examples"><img src="assets/rune-mark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/rune/tree/dev/examples"><b>Rune examples</b></a><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-examples.png?v=15efa0cfa24e" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/rune-examples.png?v=bc273b15daaa" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Official examples, from `hello` and `todo` to a settings window, video player, kit gallery and web builds.</sub>
 </td>
 </tr>
