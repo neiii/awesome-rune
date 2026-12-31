@@ -186,6 +186,14 @@
       "description": "Open-source, local-first keyboard launcher in the spirit of Raycast with app search, sealed clipboard history, snippets, scripts, window layouts, an offline calculator, and opt-in AI. In development for Windows 11 x64 with no published builds yet (build from source); Linux and macOS adapters exist in the tree but are not yet accepted."
     },
     {
+      "name": "AppDock",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/EasyGame-Vac/appdock",
+      "image": "https://raw.githubusercontent.com/EasyGame-Vac/appdock/main/assets/icon.png",
+      "description": "A native launcher and plugin workbench for Windows 10/11 x64. It scans installed software, including Store apps, and handles launching, uninstalling and winget updates. It arranges apps, folders and widgets on a multi-page desktop with a Dock and has a plugin market, themes, multiple languages and an AI assistant."
+    },
+    {
       "name": "Darkline",
       "category": "Apps",
       "subcategory": "Productivity",
