@@ -389,6 +389,14 @@
       "description": "Double-tap ⌃ to record your screen, then trim, crop and paste. For macOS."
     },
     {
+      "name": "featherplay",
+      "category": "Apps",
+      "subcategory": "Media",
+      "url": "https://github.com/candygoogy/featherplay",
+      "image": "https://raw.githubusercontent.com/candygoogy/featherplay/HEAD/.github/readme/icon.png",
+      "description": "A light, native player for YouTube Music on Windows, with an experimental Linux build: synced lyrics, scrobbling, media keys and a mini player."
+    },
+    {
       "name": "Flicks",
       "category": "Apps",
       "subcategory": "Media",
